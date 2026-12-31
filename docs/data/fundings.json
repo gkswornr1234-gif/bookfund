@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-31T07:32+09:00",
+ "updated_at": "2027-01-01T07:32+09:00",
  "runs": {
   "aladin": {
-   "at": "2026-12-31T07:31+09:00",
+   "at": "2027-01-01T07:31+09:00",
    "ok": true,
    "count": 60,
    "error": null
   },
   "yes24": {
-   "at": "2026-12-31T07:32+09:00",
+   "at": "2027-01-01T07:32+09:00",
    "ok": true,
    "count": 21,
    "error": null
   },
   "kyobo": {
-   "at": "2026-12-31T07:32+09:00",
+   "at": "2027-01-01T07:32+09:00",
    "ok": true,
    "count": 10,
    "error": null
@@ -2077,9 +2077,15 @@
      "amount": 1890000,
      "count": 84,
      "rate": 189
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1890000,
+     "count": 84,
+     "rate": 189
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "category": "예술",
    "achieved_date": "2026-10-13",
    "reg_date": "2026-10-21"
@@ -5937,9 +5943,15 @@
      "amount": 75874140,
      "count": 3865,
      "rate": 7587
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 75874140,
+     "count": 3865,
+     "rate": 7587
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "category": "소설",
    "reg_date": "2026-10-21"
   },
@@ -22418,8 +22430,8 @@
    "publisher": null,
    "category_raw": "국내도서 > 외국어 > 일본어일반 > 일본어펜글씨",
    "status": "오픈예정",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
+   "start_date": "2027-12-31",
+   "end_date": "2027-12-31",
    "release_date": null,
    "price": null,
    "goal": 500000,
@@ -22839,11 +22851,17 @@
      "amount": 0,
      "count": null,
      "rate": 0
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 0,
+     "count": null,
+     "rate": 0
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "category": "외국어",
-   "reg_date": "2026-12-31",
+   "reg_date": "2027-12-31",
    "kind": "book"
   },
   "kyobo:521": {
@@ -44694,9 +44712,15 @@
      "amount": 3861000,
      "count": 67,
      "rate": 386
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3861000,
+     "count": 67,
+     "rate": 386
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-06",
    "category": "사회·정치",
    "achieved_date": "2026-11-12"
@@ -46115,9 +46139,15 @@
      "amount": 12623220,
      "count": 431,
      "rate": 1262
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 12623220,
+     "count": 431,
+     "rate": 1262
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-07",
    "category": "시·에세이",
    "achieved_date": "2026-11-07"
@@ -46477,9 +46507,15 @@
      "amount": 1605600,
      "count": 40,
      "rate": 161
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1605600,
+     "count": 40,
+     "rate": 161
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-07",
    "category": "예술",
    "achieved_date": "2026-11-21"
@@ -47828,9 +47864,15 @@
      "amount": 4217050,
      "count": 193,
      "rate": 281
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 4217050,
+     "count": 193,
+     "rate": 281
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-10",
    "category": "사회·정치",
    "achieved_date": "2026-11-10"
@@ -49041,9 +49083,15 @@
      "amount": 3845600,
      "count": 118,
      "rate": 385
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3845600,
+     "count": 118,
+     "rate": 385
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-11",
    "category": "미분류",
    "achieved_date": "2026-11-12"
@@ -49782,9 +49830,15 @@
      "amount": 3136500,
      "count": 99,
      "rate": 627
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3136500,
+     "count": 99,
+     "rate": 627
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-12",
    "category": "예술",
    "achieved_date": "2026-11-12"
@@ -51006,9 +51060,15 @@
      "amount": 5479650,
      "count": 205,
      "rate": 548
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 5479650,
+     "count": 205,
+     "rate": 548
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-13",
    "category": "소설"
   },
@@ -51943,9 +52003,15 @@
      "amount": 2724120,
      "count": 161,
      "rate": 272
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2724120,
+     "count": 161,
+     "rate": 272
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-14",
    "category": "소설",
    "achieved_date": "2026-11-17"
@@ -54603,9 +54669,15 @@
      "amount": 0,
      "count": null,
      "rate": 7
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 0,
+     "count": null,
+     "rate": 7
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-19",
    "category": "인문",
    "achieved_date": "2026-11-25"
@@ -54892,9 +54964,15 @@
      "amount": 321480,
      "count": 19,
      "rate": 107
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 321480,
+     "count": 19,
+     "rate": 107
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-19",
    "category": "어린이"
   },
@@ -55755,9 +55833,15 @@
      "amount": 6531250,
      "count": 275,
      "rate": 653
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 6531250,
+     "count": 275,
+     "rate": 653
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-20",
    "category": "미분류"
   },
@@ -56039,9 +56123,15 @@
      "amount": 17067160,
      "count": 306,
      "rate": 3413
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 17067160,
+     "count": 306,
+     "rate": 3413
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-20",
    "category": "소설"
   },
@@ -56321,9 +56411,15 @@
      "amount": 3083400,
      "count": 175,
      "rate": 617
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3083400,
+     "count": 175,
+     "rate": 617
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-20",
    "category": "어린이",
    "achieved_date": "2026-11-20"
@@ -57317,9 +57413,15 @@
      "amount": 1252800,
      "count": 87,
      "rate": 125
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1252800,
+     "count": 87,
+     "rate": 125
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-21",
    "category": "인문",
    "achieved_date": "2026-12-09"
@@ -57705,9 +57807,15 @@
      "amount": 2113800,
      "count": 101,
      "rate": 423
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2113800,
+     "count": 101,
+     "rate": 423
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-24",
    "category": "만화"
   },
@@ -58472,9 +58580,15 @@
      "amount": 3596400,
      "count": 222,
      "rate": 106
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3596400,
+     "count": 222,
+     "rate": 106
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-25",
    "category": "인문",
    "achieved_date": "2026-12-01"
@@ -58728,9 +58842,15 @@
      "amount": 3546000,
      "count": 197,
      "rate": 355
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3546000,
+     "count": 197,
+     "rate": 355
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-25",
    "category": "시·에세이"
   },
@@ -58981,9 +59101,15 @@
      "amount": 534000,
      "count": 34,
      "rate": 107
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 534000,
+     "count": 34,
+     "rate": 107
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-25",
    "category": "어린이",
    "achieved_date": "2026-12-15"
@@ -59543,9 +59669,15 @@
      "amount": 676500,
      "count": 43,
      "rate": 226
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 676500,
+     "count": 43,
+     "rate": 226
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-26",
    "category": "어린이",
    "achieved_date": "2026-12-11"
@@ -59790,9 +59922,15 @@
      "amount": 2232000,
      "count": 124,
      "rate": 446
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2232000,
+     "count": 124,
+     "rate": 446
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-26",
    "category": "인문",
    "achieved_date": "2026-11-29"
@@ -59990,7 +60128,7 @@
    "title": "나는 커버드콜로 두 번째 월급을 번다!",
    "publisher": "진서원",
    "category_raw": "국내도서 > 경제 경영 > 투자/재테크 > 주식/ETF > ETF",
-   "status": "진행중",
+   "status": "종료",
    "start_date": "2026-11-25",
    "end_date": "2026-12-31",
    "release_date": "2027-01-04",
@@ -60403,9 +60541,15 @@
      "amount": 1692000,
      "count": 100,
      "rate": 169
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1692000,
+     "count": 100,
+     "rate": 169
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-27",
    "category": "시·에세이",
    "achieved_date": "2026-12-04"
@@ -60644,9 +60788,15 @@
      "amount": 1086750,
      "count": 69,
      "rate": 217
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1086750,
+     "count": 69,
+     "rate": 217
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-27",
    "category": "어린이",
    "achieved_date": "2026-12-05"
@@ -60987,13 +61137,13 @@
    "category_raw": "국내도서 > 인문 > 심리학 > 교양심리",
    "status": "마감임박",
    "start_date": "2026-11-27",
-   "end_date": "2027-01-03",
-   "release_date": "2027-01-04",
+   "end_date": "2027-01-06",
+   "release_date": "2027-01-07",
    "price": 17100,
    "goal": 500000,
-   "amount": 1710000,
+   "amount": 1881000,
    "count": null,
-   "rate": 342,
+   "rate": 376,
    "benefits": [
     "혜택1 (내 침대 밑에는 표범이 산다 + 새해 엽서)"
    ],
@@ -61206,12 +61356,18 @@
      "amount": 1710000,
      "count": 100,
      "rate": 342
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1881000,
+     "count": 110,
+     "rate": 376
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-27",
    "category": "인문",
-   "count_est": 100
+   "count_est": 110
   },
   "kyobo:732": {
    "store": "kyobo",
@@ -61810,9 +61966,15 @@
      "amount": 592600,
      "count": 35,
      "rate": 198
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 592600,
+     "count": 35,
+     "rate": 198
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-11-28",
    "category": "어린이",
    "achieved_date": "2026-12-11"
@@ -62870,9 +63032,15 @@
      "amount": 6388200,
      "count": 182,
      "rate": 639
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 6388200,
+     "count": 182,
+     "rate": 639
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-01",
    "category": "역사·문화",
    "achieved_date": "2026-12-02"
@@ -63088,9 +63256,15 @@
      "amount": 2277000,
      "count": 110,
      "rate": 228
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2277000,
+     "count": 110,
+     "rate": 228
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-01",
    "category": "예술",
    "achieved_date": "2026-12-03"
@@ -63305,9 +63479,15 @@
      "amount": 1421000,
      "count": 90,
      "rate": 284
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1421000,
+     "count": 90,
+     "rate": 284
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-01",
    "category": "유아",
    "achieved_date": "2026-12-01"
@@ -63524,9 +63704,15 @@
      "amount": 16292700,
      "count": 775,
      "rate": 1629
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 16292700,
+     "count": 775,
+     "rate": 1629
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-01",
    "category": "소설"
   },
@@ -63882,9 +64068,15 @@
      "amount": 3095100,
      "count": 181,
      "rate": 310
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3095100,
+     "count": 181,
+     "rate": 310
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-01",
    "category": "소설"
   },
@@ -64368,9 +64560,15 @@
      "amount": 1233540,
      "count": 77,
      "rate": 123
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1233540,
+     "count": 77,
+     "rate": 123
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-02",
    "category": "시·에세이",
    "achieved_date": "2026-12-16"
@@ -64580,9 +64778,15 @@
      "amount": 1023750,
      "count": 65,
      "rate": 102
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1023750,
+     "count": 65,
+     "rate": 102
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-02",
    "category": "인문",
    "achieved_date": "2026-12-22"
@@ -65368,9 +65572,15 @@
      "amount": 2160000,
      "count": 120,
      "rate": 216
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2160000,
+     "count": 120,
+     "rate": 216
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-03",
    "category": "시·에세이"
   },
@@ -65572,9 +65782,15 @@
      "amount": 1117500,
      "count": 76,
      "rate": 112
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1117500,
+     "count": 76,
+     "rate": 112
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-02",
    "category": "어린이"
   },
@@ -65967,9 +66183,15 @@
      "amount": 4247100,
      "count": 242,
      "rate": 425
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 4247100,
+     "count": 242,
+     "rate": 425
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-03",
    "category": "경제·경영"
   },
@@ -66269,9 +66491,15 @@
      "amount": 2605680,
      "count": 154,
      "rate": 261
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2605680,
+     "count": 154,
+     "rate": 261
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-05",
    "category": "인문",
    "achieved_date": "2026-12-09"
@@ -66462,9 +66690,15 @@
      "amount": 473760,
      "count": 14,
      "rate": 95
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 473760,
+     "count": 14,
+     "rate": 95
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-04",
    "category": "유아"
   },
@@ -66638,9 +66872,15 @@
      "amount": 1607000,
      "count": 103,
      "rate": 321
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1607000,
+     "count": 103,
+     "rate": 321
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-08",
    "category": "어린이"
   },
@@ -66812,9 +67052,15 @@
      "amount": 2340000,
      "count": 130,
      "rate": 234
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2340000,
+     "count": 130,
+     "rate": 234
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-08",
    "category": "경제·경영",
    "achieved_date": "2026-12-08"
@@ -66987,9 +67233,15 @@
      "amount": 1888740,
      "count": 122,
      "rate": 378
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1888740,
+     "count": 122,
+     "rate": 378
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-08",
    "category": "어린이",
    "achieved_date": "2026-12-08"
@@ -67161,9 +67413,15 @@
      "amount": 2059200,
      "count": 104,
      "rate": 206
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2059200,
+     "count": 104,
+     "rate": 206
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-07",
    "category": "가정·건강·취미"
   },
@@ -67335,9 +67593,15 @@
      "amount": 3235800,
      "count": 176,
      "rate": 324
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3235800,
+     "count": 176,
+     "rate": 324
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-07",
    "category": "소설"
   },
@@ -67348,15 +67612,15 @@
    "title": "성승현의 캔들차트 5대 분석기법",
    "publisher": "포르체",
    "category_raw": "국내도서 > 경제 경영 > 투자/재테크 > 재무/자산관리 > 재테크일반",
-   "status": "진행중",
+   "status": "마감임박",
    "start_date": "2026-12-08",
    "end_date": "2027-01-07",
    "release_date": "2027-01-08",
    "price": 22500,
    "goal": 1000000,
-   "amount": 26838500,
-   "count": 1181,
-   "rate": 2684,
+   "amount": 28805000,
+   "count": 1268,
+   "rate": 2880,
    "benefits": [
     "22,500원: 『성승현의 캔들차트 5대 분석기법』 1부, 펀딩 목표액별 추가 한줄평 리워드 지급",
     "23,500원: 『성승현의 캔들차트 5대 분석기법』 1부＋성승현 저자 북토크 (서울), 펀딩 목표액별 추가 한줄평 리워드 지급",
@@ -67504,9 +67768,15 @@
      "amount": 26838500,
      "count": 1181,
      "rate": 2684
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 28805000,
+     "count": 1268,
+     "rate": 2880
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-08",
    "category": "경제·경영"
   },
@@ -67795,9 +68065,15 @@
      "amount": 2439600,
      "count": 107,
      "rate": 244
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2439600,
+     "count": 107,
+     "rate": 244
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-10",
    "category": "사회·정치",
    "achieved_date": "2026-12-10"
@@ -67815,9 +68091,9 @@
    "release_date": "2027-02-26",
    "price": 108000,
    "goal": 1000000,
-   "amount": 14160000,
-   "count": 125,
-   "rate": 1416,
+   "amount": 14278000,
+   "count": 126,
+   "rate": 1428,
    "benefits": [
     "108,000원 펀딩",
     "<손가락 아래에서 색이 살아난다> 도서 1부",
@@ -67960,9 +68236,15 @@
      "amount": 14160000,
      "count": 125,
      "rate": 1416
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 14278000,
+     "count": 126,
+     "rate": 1428
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-10",
    "category": "예술"
   },
@@ -68345,9 +68627,15 @@
      "amount": 2235600,
      "count": 108,
      "rate": 224
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2235600,
+     "count": 108,
+     "rate": 224
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-10",
    "category": "경제·경영"
   },
@@ -68496,9 +68784,15 @@
      "amount": 1422660,
      "count": 93,
      "rate": 285
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1422660,
+     "count": 93,
+     "rate": 285
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-12",
    "category": "어린이"
   },
@@ -68645,9 +68939,15 @@
      "amount": 855000,
      "count": 50,
      "rate": 86
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 855000,
+     "count": 50,
+     "rate": 86
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-11",
    "category": "종교"
   },
@@ -68796,9 +69096,15 @@
      "amount": 2649240,
      "count": 119,
      "rate": 265
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2649240,
+     "count": 119,
+     "rate": 265
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-11",
    "category": "소설"
   },
@@ -68962,9 +69268,9 @@
    "release_date": "2027-01-07",
    "price": 18900,
    "goal": 1000000,
-   "amount": 1360800,
-   "count": 72,
-   "rate": 136,
+   "amount": 1379700,
+   "count": 73,
+   "rate": 138,
    "benefits": [
     "18,900원: 『공부 케미 육아법』 1부, 워크북 PDF 파일",
     "달성 단계별 한줄평 적립 최대 5%"
@@ -69074,9 +69380,15 @@
      "amount": 1360800,
      "count": 72,
      "rate": 136
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1379700,
+     "count": 73,
+     "rate": 138
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-14",
    "category": "가정·건강·취미"
   },
@@ -69206,9 +69518,15 @@
      "amount": 460550,
      "count": 27,
      "rate": 46
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 460550,
+     "count": 27,
+     "rate": 46
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-14",
    "category": "어린이"
   },
@@ -69583,9 +69901,9 @@
    "release_date": "2027-01-11",
    "price": 6300,
    "goal": 500000,
-   "amount": 201600,
+   "amount": 234900,
    "count": null,
-   "rate": 40,
+   "rate": 46,
    "benefits": [
     "혜택1 (막히면 QR 체크: 스도쿠 300 스프링북 초급 • 중급 ①)",
     "혜택2 (막히면 QR 체크 스도쿠 300 스프링북 초급•중급 ① + 코이노 1350 스도쿠 양면연필 1자루)"
@@ -69697,12 +70015,18 @@
      "amount": 201600,
      "count": 32,
      "rate": 40
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 234900,
+     "count": 37,
+     "rate": 46
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-14",
    "category": "가정·건강·취미",
-   "count_est": 32
+   "count_est": 37
   },
   "kyobo:754": {
    "store": "kyobo",
@@ -69839,9 +70163,9 @@
    "release_date": "2027-01-05",
    "price": 29700,
    "goal": 1500000,
-   "amount": 2870400,
+   "amount": 3060600,
    "count": null,
-   "rate": 191,
+   "rate": 204,
    "benefits": [
     "혜택1 (컨셉 도감)",
     "혜택2 (컨셉 도감+콘셉트 스케치북)"
@@ -69953,12 +70277,18 @@
      "amount": 2870400,
      "count": 97,
      "rate": 191
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3060600,
+     "count": 103,
+     "rate": 204
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-16",
    "category": "자기계발",
-   "count_est": 97
+   "count_est": 103
   },
   "kyobo:756": {
    "store": "kyobo",
@@ -69973,9 +70303,9 @@
    "release_date": "2027-01-05",
    "price": 33040,
    "goal": 500000,
-   "amount": 5903920,
+   "amount": 5970000,
    "count": null,
-   "rate": 1180,
+   "rate": 1194,
    "benefits": [
     "혜택1 (혈관, 터지기 전에 알아야 할 모든 것 + 나이 탓인 줄 알았는데 혈관 탓입니다 + 혈관 수첩)",
     "혜택2 (혈관, 터지기 전에 알아야 할 모든 것 + 혈관 수첩)",
@@ -70088,12 +70418,18 @@
      "amount": 5903920,
      "count": 179,
      "rate": 1180
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 5970000,
+     "count": 181,
+     "rate": 1194
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-15",
    "category": "가정·건강·취미",
-   "count_est": 179
+   "count_est": 181
   },
   "yes24:279124": {
    "store": "yes24",
@@ -70108,9 +70444,9 @@
    "release_date": "2027-01-06",
    "price": 20700,
    "goal": 1000000,
-   "amount": 4367700,
-   "count": 211,
-   "rate": 437,
+   "amount": 4409100,
+   "count": 213,
+   "rate": 441,
    "benefits": [
     "20,700원: 『챗GPT 부동산 투자』 1부＋세빛희의 시크릿 프롬프트 20 부록 (책과 랩핑), 펀딩 목표액별 추가 한줄평 리워드 지급",
     "달성 단계별 한줄평 적립 최대 5%"
@@ -70214,9 +70550,15 @@
      "amount": 4367700,
      "count": 211,
      "rate": 437
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 4409100,
+     "count": 213,
+     "rate": 441
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-15",
    "category": "경제·경영"
   },
@@ -70335,9 +70677,15 @@
      "amount": 2090400,
      "count": 118,
      "rate": 209
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2090400,
+     "count": 118,
+     "rate": 209
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-17",
    "category": "소설",
    "achieved_date": "2026-12-25"
@@ -70349,15 +70697,15 @@
    "title": "나의 최애는…,고양이!",
    "publisher": "사계절",
    "category_raw": "국내도서 > 어린이 > 1-2학년 > 1-2학년 학습 > 1-2학년 과학/환경",
-   "status": "진행중",
+   "status": "마감임박",
    "start_date": "2026-12-16",
    "end_date": "2027-01-07",
    "release_date": "2027-01-08",
    "price": 13500,
    "goal": 1000000,
-   "amount": 1573500,
-   "count": 99,
-   "rate": 157,
+   "amount": 1606500,
+   "count": 101,
+   "rate": 161,
    "benefits": [
     "13,500원: 『나의 최애는…,고양이!』 1부",
     "16,500원: 『나의 최애는…,고양이!』 1부, 고양이 일러스트 마그넷 2종 세트",
@@ -70456,9 +70804,15 @@
      "amount": 1573500,
      "count": 99,
      "rate": 157
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1606500,
+     "count": 101,
+     "rate": 161
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-16",
    "category": "어린이"
   },
@@ -70475,9 +70829,9 @@
    "release_date": "2027-01-15",
    "price": 19800,
    "goal": 500000,
-   "amount": 1366200,
+   "amount": 1445400,
    "count": null,
-   "rate": 273,
+   "rate": 289,
    "benefits": [
     "혜택1 (취향대로 뮤지엄 산책)"
    ],
@@ -70576,29 +70930,35 @@
      "amount": 1366200,
      "count": 69,
      "rate": 273
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1445400,
+     "count": 73,
+     "rate": 289
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-21",
    "category": "시·에세이",
-   "count_est": 69
+   "count_est": 73
   },
   "aladin:3111": {
    "store": "aladin",
    "id": "3111",
    "url": "https://www.aladin.co.kr/m/bookfund/view.aspx?pid=3111",
-   "title": "우리는 리미티드 에디션 - 아이를 고치려던 엄마의 기록",
+   "title": "우리는 리미티드 에디션",
    "publisher": "북마티니",
    "category_raw": "좋은부모 · 육아 에세이",
-   "status": "마감임박",
+   "status": "종료",
    "start_date": null,
    "end_date": "2026-12-31",
    "release_date": "2027-01-26",
    "price": 17820,
    "goal": 1000000,
-   "amount": 1782000,
-   "count": 100,
-   "rate": 178,
+   "amount": 2031480,
+   "count": 114,
+   "rate": 203,
    "benefits": [
     "17,820원 펀딩",
     "<우리는 리미티드 에디션> 도서 1부",
@@ -70693,9 +71053,15 @@
      "amount": 1782000,
      "count": 100,
      "rate": 178
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2031480,
+     "count": 114,
+     "rate": 203
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-18",
    "category": "시·에세이"
   },
@@ -70712,9 +71078,9 @@
    "release_date": "2027-01-20",
    "price": null,
    "goal": 1000000,
-   "amount": 2005700,
-   "count": 33,
-   "rate": 201,
+   "amount": 2194400,
+   "count": 36,
+   "rate": 219,
    "benefits": [],
    "image": "https://image.aladin.co.kr/img/banner/mobile/2026/04/bookfund3112_sum.jpg",
    "isbn": null,
@@ -70803,9 +71169,15 @@
      "amount": 2005700,
      "count": 33,
      "rate": 201
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2194400,
+     "count": 36,
+     "rate": 219
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-18",
    "category": "미분류"
   },
@@ -70822,9 +71194,9 @@
    "release_date": "2027-01-13",
    "price": 15120,
    "goal": 1000000,
-   "amount": 2081520,
-   "count": 131,
-   "rate": 208,
+   "amount": 2142000,
+   "count": 135,
+   "rate": 214,
    "benefits": [
     "15,120원: 『출동! 의학 탐정 닥터 찬 1』 1부",
     "18,000원: 『출동! 의학 탐정 닥터 찬 1』 1부 , 손소독제",
@@ -70893,9 +71265,15 @@
      "amount": 2081520,
      "count": 131,
      "rate": 208
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2142000,
+     "count": 135,
+     "rate": 214
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-21",
    "category": "어린이"
   },
@@ -70912,9 +71290,9 @@
    "release_date": "2027-01-06",
    "price": 22500,
    "goal": 1000000,
-   "amount": 1462500,
-   "count": 65,
-   "rate": 146,
+   "amount": 1575000,
+   "count": 70,
+   "rate": 158,
    "benefits": [
     "22,500원: 『신뢰 자산』 1부, 펀딩 목표액별 추가 한줄평 리워드 지급",
     "달성 단계별 한줄평 적립 최대 5%"
@@ -70982,9 +71360,15 @@
      "amount": 1462500,
      "count": 65,
      "rate": 146
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1575000,
+     "count": 70,
+     "rate": 158
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-21",
    "category": "경제·경영"
   },
@@ -71001,9 +71385,9 @@
    "release_date": "2027-01-18",
    "price": 16200,
    "goal": 500000,
-   "amount": 631800,
-   "count": 39,
-   "rate": 126,
+   "amount": 664200,
+   "count": 41,
+   "rate": 133,
    "benefits": [
     "16,200원 펀딩",
     "<추억으로 가득 차면> 도서 1부",
@@ -71067,9 +71451,15 @@
      "amount": 631800,
      "count": 39,
      "rate": 126
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 664200,
+     "count": 41,
+     "rate": 133
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-23",
    "category": "어린이",
    "achieved_date": "2026-12-30"
@@ -71151,9 +71541,15 @@
      "amount": 1138500,
      "count": 23,
      "rate": 114
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1138500,
+     "count": 23,
+     "rate": 114
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-22",
    "category": "인문"
   },
@@ -71206,9 +71602,9 @@
    "release_date": "2027-01-06",
    "price": 17100,
    "goal": 500000,
-   "amount": 2640100,
+   "amount": 2759800,
    "count": null,
-   "rate": 528,
+   "rate": 551,
    "benefits": [
     "혜택1 (여성을 위한 ADHD 가이드)",
     "혜택2 (여성을 위한 ADHD 가이드 + <책에서 꺼낸 도구들> 문구팩)"
@@ -71272,12 +71668,18 @@
      "amount": 2640100,
      "count": 154,
      "rate": 528
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 2759800,
+     "count": 161,
+     "rate": 551
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-22",
    "category": "인문",
-   "count_est": 154
+   "count_est": 161
   },
   "yes24:279438": {
    "store": "yes24",
@@ -71292,9 +71694,9 @@
    "release_date": "2027-01-15",
    "price": 17100,
    "goal": 1000000,
-   "amount": 2787300,
-   "count": 163,
-   "rate": 279,
+   "amount": 3146400,
+   "count": 184,
+   "rate": 315,
    "benefits": [
     "17,100원: 『리앤 할머니』 1부",
     "달성 단계별 한줄평 적립 최대 5%"
@@ -71344,9 +71746,15 @@
      "amount": 2787300,
      "count": 163,
      "rate": 279
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 3146400,
+     "count": 184,
+     "rate": 315
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-24",
    "category": "시·에세이"
   },
@@ -71361,13 +71769,13 @@
    "start_date": null,
    "end_date": "2027-01-18",
    "release_date": "2027-01-19",
-   "price": 73260,
+   "price": 61040,
    "goal": 1000000,
-   "amount": 512820,
-   "count": 14,
-   "rate": 51,
+   "amount": 457800,
+   "count": 15,
+   "rate": 46,
    "benefits": [
-    "36,630원 펀딩",
+    "30,520원 펀딩",
     "<보림 개념 수학: 도형 대칭 선> 도서 1부",
     "달성 단계별 추가 마일리지 최대 4%"
    ],
@@ -71392,9 +71800,15 @@
      "amount": 512820,
      "count": 14,
      "rate": 51
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 457800,
+     "count": 15,
+     "rate": 46
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-29",
    "category": "미분류"
   },
@@ -71411,9 +71825,9 @@
    "release_date": "2027-01-19",
    "price": 15120,
    "goal": 1000000,
-   "amount": 643920,
-   "count": 41,
-   "rate": 64,
+   "amount": 736640,
+   "count": 47,
+   "rate": 74,
    "benefits": [
     "15,120원: 『사과하기 싫어!』 1부",
     "16,120원: 『사과하기 싫어!』 1부, 파우치 필통",
@@ -71440,9 +71854,15 @@
      "amount": 643920,
      "count": 41,
      "rate": 64
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 736640,
+     "count": 47,
+     "rate": 74
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-28",
    "category": "어린이"
   },
@@ -71459,9 +71879,9 @@
    "release_date": "2027-01-11",
    "price": 16200,
    "goal": 1000000,
-   "amount": 1390800,
-   "count": 84,
-   "rate": 139,
+   "amount": 1490000,
+   "count": 90,
+   "rate": 149,
    "benefits": [
     "16,200원: 『나는 산책하듯 살기로 했다』 1부",
     "17,200원: 『나는 산책하듯 살기로 했다』 1부＋마우스패드",
@@ -71488,9 +71908,15 @@
      "amount": 1390800,
      "count": 84,
      "rate": 139
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1490000,
+     "count": 90,
+     "rate": 149
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-28",
    "category": "시·에세이"
   },
@@ -71507,9 +71933,9 @@
    "release_date": "2027-01-15",
    "price": 22500,
    "goal": 500000,
-   "amount": 1575000,
+   "amount": 1665000,
    "count": null,
-   "rate": 315,
+   "rate": 333,
    "benefits": [
     "혜택1 (AI로 최적의 주식투자 매매)"
    ],
@@ -71536,12 +71962,18 @@
      "amount": 1575000,
      "count": 70,
      "rate": 315
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1665000,
+     "count": 74,
+     "rate": 333
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-28",
    "category": "경제·경영",
-   "count_est": 70
+   "count_est": 74
   },
   "kyobo:765": {
    "store": "kyobo",
@@ -71556,9 +71988,9 @@
    "release_date": "2027-01-14",
    "price": 17820,
    "goal": 1500000,
-   "amount": 145560,
+   "amount": 1518700,
    "count": null,
-   "rate": 9,
+   "rate": 101,
    "benefits": [
     "혜택1 (과학이 좋아 의대에 간다)",
     "혜택2 (과학이 좋아 의대에 간다+의학 진로 탐구 워크북)"
@@ -71580,12 +72012,18 @@
      "amount": 145560,
      "count": 8,
      "rate": 9
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1518700,
+     "count": 85,
+     "rate": 101
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-30",
    "category": "청소년",
-   "count_est": 8
+   "count_est": 85
   },
   "aladin:3116": {
    "store": "aladin",
@@ -71600,9 +72038,9 @@
    "release_date": "2027-01-20",
    "price": 18000,
    "goal": 500000,
-   "amount": 91000,
-   "count": 5,
-   "rate": 18,
+   "amount": 166000,
+   "count": 9,
+   "rate": 33,
    "benefits": [
     "18,000원 펀딩",
     "<다시, 키키와 나> 도서 1부",
@@ -71617,9 +72055,15 @@
      "amount": 91000,
      "count": 5,
      "rate": 18
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 166000,
+     "count": 9,
+     "rate": 33
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-31",
    "category": "유아"
   },
@@ -71636,9 +72080,9 @@
    "release_date": "2027-01-28",
    "price": 70200,
    "goal": 1000000,
-   "amount": 4282200,
-   "count": 61,
-   "rate": 428,
+   "amount": 5967000,
+   "count": 85,
+   "rate": 597,
    "benefits": [
     "70,200원 펀딩",
     "<알렉상드르 코제브의 헤겔 독해 입문> 도서 1부",
@@ -71655,9 +72099,15 @@
      "amount": 4282200,
      "count": 61,
      "rate": 428
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 5967000,
+     "count": 85,
+     "rate": 597
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-31",
    "category": "인문"
   },
@@ -71674,9 +72124,9 @@
    "release_date": "2027-01-20",
    "price": 18000,
    "goal": 1000000,
-   "amount": 1224000,
-   "count": 68,
-   "rate": 122,
+   "amount": 1314000,
+   "count": 73,
+   "rate": 131,
    "benefits": [
     "18,000원: 『선생님, 혼자 싸우지 마세요』 1부, 펀딩 목표액별 추가 한줄평 리워드 지급",
     "달성 단계별 한줄평 적립 최대 5%"
@@ -71690,9 +72140,15 @@
      "amount": 1224000,
      "count": 68,
      "rate": 122
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 1314000,
+     "count": 73,
+     "rate": 131
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-30",
    "category": "자기계발"
   },
@@ -71717,7 +72173,7 @@
     "혜택2 (브로콜리라도 좋아해! + 브로콜리 키링)"
    ],
    "image": "https://contents.kyobobook.co.kr/etc/ec/fndg/013d37365f494954a838cb852f1471d7.jpg",
-   "headline": "현직 초등교사가 교실에서 발견한 아이들의 서툴고 사랑스러운 첫사랑",
+   "headline": "브로콜리는 싫지만, 짝꿍은 좋아!",
    "kind": "book",
    "isbn": "9788959985388",
    "first_seen": "2026-12-31",
@@ -71727,12 +72183,131 @@
      "amount": 12600,
      "count": 1,
      "rate": 2
+    },
+    {
+     "d": "2027-01-01",
+     "amount": 12600,
+     "count": 1,
+     "rate": 2
     }
    ],
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "reg_date": "2026-12-30",
    "category": "어린이",
    "count_est": 1
+  },
+  "aladin:3120": {
+   "store": "aladin",
+   "id": "3120",
+   "url": "https://www.aladin.co.kr/m/bookfund/view.aspx?pid=3120",
+   "title": "우리 딸은 엄마가 둘",
+   "publisher": "위즈덤하우스",
+   "category_raw": "국내도서 > 에세이",
+   "status": "진행중",
+   "start_date": null,
+   "end_date": "2027-01-13",
+   "release_date": "2027-01-20",
+   "price": 31500,
+   "goal": 1000000,
+   "amount": 3394500,
+   "count": 138,
+   "rate": 339,
+   "benefits": [
+    "16,200원 펀딩",
+    "<우리 딸은 엄마가 둘> 도서 1부",
+    "작가 친필 편지가 담긴 후원자 명단 엽서 인쇄",
+    "달성 단계별 추가 마일리지 최대 4%"
+   ],
+   "image": "https://image.aladin.co.kr/img/banner/mobile/2026/04/bookfund3120_sum.jpg",
+   "isbn": "K142132095",
+   "achieved_date": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "history": [
+    {
+     "d": "2027-01-01",
+     "amount": 3394500,
+     "count": 138,
+     "rate": 339
+    }
+   ],
+   "last_seen": "2027-01-01",
+   "reg_date": "2027-01-01",
+   "category": "시·에세이"
+  },
+  "aladin:3118": {
+   "store": "aladin",
+   "id": "3118",
+   "url": "https://www.aladin.co.kr/m/bookfund/view.aspx?pid=3118",
+   "title": "에드워드 사이드 , 어느 비평가의 잔향",
+   "publisher": "연립서가",
+   "category_raw": "국내도서 > 인문학 > 인문 비평",
+   "status": "진행중",
+   "start_date": null,
+   "end_date": "2027-01-13",
+   "release_date": "2027-01-22",
+   "price": 17100,
+   "goal": 1000000,
+   "amount": 478800,
+   "count": 28,
+   "rate": 48,
+   "benefits": [
+    "17,100원 펀딩",
+    "<에드워드 사이드, 어느 비평가의 잔향> 도서 1부",
+    "후원자 명단 인쇄 엽서 삽지",
+    "달성 단계별 추가 마일리지 최대 4%"
+   ],
+   "image": "https://image.aladin.co.kr/img/banner/mobile/2026/04/bookfund3118_sum.jpg",
+   "isbn": "K952132099",
+   "first_seen": "2027-01-01",
+   "history": [
+    {
+     "d": "2027-01-01",
+     "amount": 478800,
+     "count": 28,
+     "rate": 48
+    }
+   ],
+   "last_seen": "2027-01-01",
+   "reg_date": "2027-01-01",
+   "category": "인문"
+  },
+  "aladin:3119": {
+   "store": "aladin",
+   "id": "3119",
+   "url": "https://www.aladin.co.kr/m/bookfund/view.aspx?pid=3119",
+   "title": "순정만화에서 장르의 계보를 찾다",
+   "publisher": "구픽",
+   "category_raw": "국내도서 > 만화 > 만화비평",
+   "status": "진행중",
+   "start_date": null,
+   "end_date": "2027-01-14",
+   "release_date": "2027-01-28",
+   "price": 19620,
+   "goal": 500000,
+   "amount": 902520,
+   "count": 46,
+   "rate": 181,
+   "benefits": [
+    "19,620원 펀딩",
+    "<순정만화에서 장르의 계보를 찾다> 도서 1권",
+    "후원자 명단 엽서 삽지",
+    "달성 단계별 추가 마일리지 최대 4%"
+   ],
+   "image": "https://image.aladin.co.kr/img/banner/mobile/2026/04/bookfund3119_sum.jpg",
+   "isbn": "K072132094",
+   "achieved_date": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "history": [
+    {
+     "d": "2027-01-01",
+     "amount": 902520,
+     "count": 46,
+     "rate": 181
+    }
+   ],
+   "last_seen": "2027-01-01",
+   "reg_date": "2027-01-01",
+   "category": "만화"
   }
  }
 }
